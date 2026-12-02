@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://pedromachado1935-ux.github.io/medita-site/sitemap.xml
