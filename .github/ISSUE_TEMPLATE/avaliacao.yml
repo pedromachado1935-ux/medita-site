@@ -1,0 +1,57 @@
+name: Avaliar o Medita
+description: Conte como foi sua experiência com a versão pública.
+title: '[Avaliação] '
+labels:
+- avaliacao
+body:
+- type: markdown
+  attributes:
+    value: Obrigado por contribuir! Este formulário cria uma publicação **pública**
+      no GitHub. Não informe senhas, dados pessoais, imagens de pessoas sem autorização,
+      informações de câmeras ou dados de terceiros.
+- type: dropdown
+  id: rating
+  attributes:
+    label: Nota de 1 a 5 estrelas
+    options:
+    - 1 — Muito ruim
+    - 2 — Ruim
+    - 3 — Regular
+    - 4 — Muito bom
+    - 5 — Excelente
+  validations:
+    required: true
+- type: dropdown
+  id: platform
+  attributes:
+    label: Plataforma
+    options:
+    - Windows
+    - Linux
+    - Android
+    - Site
+    - Outra
+  validations:
+    required: true
+- type: input
+  id: version
+  attributes:
+    label: Versão utilizada
+    description: 'Ex.: 1.0.0 Essence'
+  validations:
+    required: false
+- type: textarea
+  id: experience
+  attributes:
+    label: Sua experiência
+    description: O que funcionou bem? O que pode melhorar?
+  validations:
+    required: false
+- type: checkboxes
+  id: public
+  attributes:
+    label: Publicação e privacidade
+    options:
+    - label: Entendo que meu relato e perfil GitHub serão públicos e não incluí informações
+        privadas.
+      required: true

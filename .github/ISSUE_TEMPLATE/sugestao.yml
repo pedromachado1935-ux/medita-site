@@ -1,0 +1,43 @@
+name: Sugerir melhoria
+description: Compartilhe uma ideia de melhoria.
+title: '[Sugestão] '
+labels:
+- enhancement
+body:
+- type: markdown
+  attributes:
+    value: Obrigado por contribuir! Este formulário cria uma publicação **pública**
+      no GitHub. Não informe senhas, dados pessoais, imagens de pessoas sem autorização,
+      informações de câmeras ou dados de terceiros.
+- type: dropdown
+  id: platform
+  attributes:
+    label: Plataforma
+    options:
+    - Windows
+    - Linux
+    - Android
+    - Site
+    - Outra
+  validations:
+    required: true
+- type: textarea
+  id: need
+  attributes:
+    label: Qual necessidade você quer resolver?
+  validations:
+    required: true
+- type: textarea
+  id: idea
+  attributes:
+    label: Como imagina a melhoria?
+  validations:
+    required: true
+- type: checkboxes
+  id: public
+  attributes:
+    label: Publicação e privacidade
+    options:
+    - label: Entendo que meu relato e perfil GitHub serão públicos e não incluí informações
+        privadas.
+      required: true

@@ -3,3 +3,5 @@
 .future-actions{justify-content:flex-start}.share-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.share-links .button{min-height:44px}.nav nav{gap:clamp(12px,1.6vw,23px)}@media(max-width:760px){.share-links .button{flex:1 1 135px}.nav nav{gap:12px}}
 
 .foot>div{min-width:0;max-width:100%}.foot>div:last-child{display:flex;flex-wrap:wrap;gap:10px 15px;align-items:flex-start}.foot>div:last-child a{margin-right:0}
+
+.feedback-tile{display:flex;flex-direction:column;align-items:flex-start}.feedback-tile p{margin-bottom:20px}.feedback-tile .button{margin-top:auto}.feedback-tile h3{overflow-wrap:anywhere}

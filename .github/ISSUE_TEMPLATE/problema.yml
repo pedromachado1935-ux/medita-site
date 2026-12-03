@@ -1,0 +1,57 @@
+name: Relatar problema
+description: Ajude a identificar e reproduzir uma falha.
+title: '[Problema] '
+labels:
+- bug
+body:
+- type: markdown
+  attributes:
+    value: Obrigado por contribuir! Este formulário cria uma publicação **pública**
+      no GitHub. Não informe senhas, dados pessoais, imagens de pessoas sem autorização,
+      informações de câmeras ou dados de terceiros.
+- type: dropdown
+  id: platform
+  attributes:
+    label: Plataforma
+    options:
+    - Windows
+    - Linux
+    - Android
+    - Site
+    - Outra
+  validations:
+    required: true
+- type: input
+  id: version
+  attributes:
+    label: Versão utilizada
+    description: 'Ex.: 1.0.0 Essence'
+  validations:
+    required: false
+- type: textarea
+  id: steps
+  attributes:
+    label: Como reproduzir
+    description: Descreva os passos, sem dados privados.
+  validations:
+    required: true
+- type: textarea
+  id: expected
+  attributes:
+    label: Resultado esperado
+  validations:
+    required: true
+- type: textarea
+  id: actual
+  attributes:
+    label: Resultado observado
+  validations:
+    required: true
+- type: checkboxes
+  id: public
+  attributes:
+    label: Publicação e privacidade
+    options:
+    - label: Entendo que meu relato e perfil GitHub serão públicos e não incluí informações
+        privadas.
+      required: true
