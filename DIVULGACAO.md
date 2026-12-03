@@ -1,10 +1,20 @@
-# Divulgação orgânica
+# Divulgação orgânica — Medita Essence
+
+Objetivo: alcançar igrejas e equipes de mídia, sem monetização, anúncios pagos, compra de tráfego ou mensagens em massa.
 
 Site: https://pedromachado1935-ux.github.io/medita-site/
-Sitemap: https://pedromachado1935-ux.github.io/medita-site/sitemap.xml
 
-1. Adicionar propriedade de prefixo de URL no Google Search Console, verificar por arquivo HTML ou meta tag fornecido pela conta e enviar sitemap. Solicitar indexação da página inicial. Não há garantia de inclusão ou posição.
-2. Melhorar descrições e conteúdo útil para buscas como software de projeção bíblica para igrejas, controle remoto de apresentações para igrejas, projeção de versículos no Linux.
-3. Compartilhar o portal com operadores de mídia e comunidades de software livre, com autorização e sem spam. Convidar a conhecer o projeto, não anunciar disponibilidade pública dos pacotes enquanto restritos.
-4. Publicar vídeo curto de operação real, manual e notas de lançamento. Após assinatura e auditoria, liberar downloads e preparar F-Droid.
-5. Medir impressões e cliques no Search Console; não comprar tráfego artificial, avaliações ou links.
+## Mensagem para divulgação
+
+Conheça o Medita: um projeto independente, gratuito e sem finalidade de lucro, pensado para ajudar igrejas com projeção bíblica, cânticos, mídias e controle pelo celular.
+https://pedromachado1935-ux.github.io/medita-site/
+
+## Canais recomendados
+- WhatsApp e Telegram: grupos de mídia e igrejas com autorização dos administradores.
+- Instagram, Facebook e YouTube: demonstrações da versão pública, tutoriais, história do projeto.
+- LinkedIn e GitHub: trajetória técnica, documentação, notas oficiais e convite a feedback.
+- Comunidades Linux e software: compartilhar quando pertinente às regras locais, sem afirmar que todo o código é público.
+- Google Search Console: solicitar indexação da página e acompanhar impressões.
+- Bing/IndexNow: notificar URLs modificadas com a chave verificada.
+
+Não prometer datas ou publicar builds, imagens ou código experimental. Não divulgar imagens de câmeras ou informações de terceiros. Evitar spam, avaliações artificiais e links comprados.
