@@ -1,10 +1,9 @@
 # Medita — portal oficial
 
-[Acessar o site oficial](https://pedromachado1935-ux.github.io/medita-site/)
+Site estático do projeto independente Medita, destinado a apresentar o ecossistema Presenter, Remote, Design e Board, documentar a operação e distinguir versões históricas de laboratório.
 
-Medita Presenter para Windows e Linux e Medita Remote para Android. Software de projeção bíblica, cânticos, mídia e controle de apresentações para igrejas.
+- [Portal](https://pedromachado1935-ux.github.io/medita-site/)
+- [Critérios e evidências de qualidade do portal](PORTAL-QA.md)
+- [Distribuições públicas históricas](https://github.com/pedromachado1935-ux/medita-site/releases)
 
-[Guia de operação e capturas reais](https://pedromachado1935-ux.github.io/medita-site/guia.html) · [Sobre o projeto, autoria e segurança](https://pedromachado1935-ux.github.io/medita-site/projeto.html)
-
-# Portal institucional Medita
-Site estático, sem scripts ou rastreadores próprios. O código e instaladores ficam no repositório Medita. A distribuição permanece restrita enquanto o lançamento não estiver publicado.
+O desenvolvimento da série 1.1 é privado. Não publique pacotes experimentais, credenciais ou capturas privadas neste repositório. Atualize as evidências e notas ao modificar o canal de distribuição. Preserve licenças e atribuições dos componentes.
